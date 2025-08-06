@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Szablon Quizu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div>
+    <span id="pytanie"></span>
+    <br>
+    <div class="odpowiedz" onclick="odpWTymPytaniu = 1;zaznaczanie(0)"></div>
+    <div class="odpowiedz" onclick="odpWTymPytaniu = 2;zaznaczanie(1)"></div>
+    <div class="odpowiedz" onclick="odpWTymPytaniu = 3;zaznaczanie(2)"></div>
+    <div class="odpowiedz" onclick="odpWTymPytaniu = 4;zaznaczanie(3)"></div>
+    <div id="zatwierdz" onclick=";sprawdzanieZadania()">zatwierdź</div>
+  </div>
+</body>
+</html>
+<script src="script.js"></script>
